@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noman Khan | Portfolio</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Lab 3: Frontend Foundations - HTML5 Structure & CSS3 Styling
+         Student: Noman Khan | CMIS ID: 1685-2026 | Teacher: Miss Faarah Khan -->
+
+    <!-- 1. Header & Navigation (Flexbox) -->
+    <header class="site-header">
+        <a href="#home" class="brand">Noman Khan</a>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 2. Home Section -->
+        <section id="home" class="hero">
+            <div class="hero-text">
+                <h1>Hi, I'm Noman Khan</h1>
+                <p>I am an IT student and aspiring web developer. I enjoy building clean, responsive web pages with HTML5 and CSS3.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn">View my projects</a>
+                    <a href="#contact" class="btn btn-outline">Contact me</a>
+                </div>
+            </div>
+            <img class="profile-pic" src="images/profile.png" alt="Profile picture of Noman Khan">
+        </section>
+
+        <!-- 3. About Me Section -->
+        <section id="about" class="section">
+            <h2>About Me</h2>
+            <div class="about-grid">
+                <article class="about-card">
+                    <h3>Introduction</h3>
+                    <p>I am Noman Khan, a university student who likes turning ideas into working websites, presentations and spreadsheets. I learn best by finishing small projects and improving each one.</p>
+                </article>
+                <article class="about-card">
+                    <h3>Education</h3>
+                    <p>Currently studying for a bachelor's degree at university (CMIS ID: 1685-2026). My courses so far include Introduction to Information Technology and Web Development.</p>
+                </article>
+                <article class="about-card">
+                    <h3>Career Objectives</h3>
+                    <p>I want to become a professional web developer, build fast and accessible websites, and grow step by step into full-stack development.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- 4. Skills Section -->
+        <section id="skills" class="section section-alt">
+            <h2>Skills</h2>
+            <ul class="skills-list">
+                <li class="skill-card">HTML5</li>
+                <li class="skill-card">CSS3</li>
+                <li class="skill-card">Flexbox and Grid</li>
+                <li class="skill-card">Responsive Design</li>
+                <li class="skill-card">VS Code</li>
+                <li class="skill-card">MS PowerPoint and Excel</li>
+            </ul>
+        </section>
+
+        <!-- 5. Projects Section (CSS Grid) -->
+        <section id="projects" class="section">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <h3>ViewTube UI</h3>
+                    <p>A YouTube-like interface built with HTML and CSS. It has a fixed header and sidebar, a video grid with hover effects, and a mobile layout.</p>
+                    <span class="tags">HTML &bull; CSS &bull; Flexbox &bull; Grid</span>
+                </article>
+                <article class="project-card">
+                    <h3>AI Presentation</h3>
+                    <p>A PowerPoint presentation on Artificial Intelligence with themes, a table, diagrams, animations, transitions and a hyperlink button.</p>
+                    <span class="tags">PowerPoint &bull; Slide design</span>
+                </article>
+                <article class="project-card">
+                    <h3>Marks Sheet</h3>
+                    <p>An Excel marks sheet that calculates total, percentage, average and grade with formulas, and shows the result in a column chart.</p>
+                    <span class="tags">Excel &bull; Formulas &bull; Charts</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- 6. Contact Section -->
+        <section id="contact" class="section section-alt">
+            <h2>Contact Me</h2>
+            <form class="contact-form" action="#" method="post">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="What is this about?" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Write your message" required></textarea>
+
+                <button type="submit" class="btn">Send message</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- 7. Footer -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Noman Khan. All rights reserved.</p>
+    </footer>
+</body>
+</html>
